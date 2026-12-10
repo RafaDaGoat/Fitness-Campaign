@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOVE BEYOND — 30 Days to Unstoppable</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            carbon: '#090A0F',
+            surface: '#12151E',
+            surfaceLight: '#1A1E2B',
+            limeNeon: '#D4FF00',
+            orangeElectric: '#FF5500',
+          },
+          fontFamily: {
+            display: ['Space Grotesk', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="antialiased selection:bg-limeNeon selection:text-carbon">
+
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-carbon/85 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-limeNeon text-carbon font-display font-bold flex items-center justify-center text-lg">M</span>
+        <span class="font-display font-bold text-xl tracking-tight">MOVE<span class="text-limeNeon">BEYOND</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+        <a href="#pillars" class="hover:text-limeNeon transition">The Mission</a>
+        <a href="#challenge" class="hover:text-limeNeon transition">30-Day Tracker</a>
+        <a href="#calculator" class="hover:text-limeNeon transition">Fuel Estimator</a>
+        <a href="#community" class="hover:text-limeNeon transition">Stories</a>
+      </nav>
+      <a href="#join" class="bg-limeNeon text-carbon font-display font-bold text-sm px-5 py-2.5 rounded-full hover:bg-white transition">
+        Join Free
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-16 pb-24 lg:pt-28 lg:pb-32">
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[700px] h-[400px] bg-limeNeon/10 blur-[140px] rounded-full pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surfaceLight border border-white/10 text-xs font-semibold uppercase tracking-widest text-limeNeon mb-6">
+        <span class="w-2 h-2 rounded-full bg-orangeElectric animate-pulse"></span>
+        Global Movement • Cohort Open Now
+      </div>
+      <h1 class="text-5xl sm:text-7xl lg:text-8xl font-bold tracking-tight uppercase leading-[0.95] max-w-5xl mx-auto">
+        30 Days To <span class="text-transparent bg-clip-text bg-gradient-to-r from-limeNeon via-lime-300 to-orangeElectric">Unstoppable</span>
+      </h1>
+      <p class="mt-6 text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed">
+        No extreme fads. No gatekeeping. Just 30 minutes of intentional daily movement, real accountability, and a global community built to show up every single day.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#join" class="w-full sm:w-auto px-8 py-4 rounded-full bg-limeNeon text-carbon font-display font-bold text-base uppercase tracking-wider neon-glow transition">
+          Claim Your Free Pass
+        </a>
+        <a href="#challenge" class="w-full sm:w-auto px-8 py-4 rounded-full bg-surfaceLight hover:bg-white/10 border border-white/10 font-display font-bold text-base uppercase tracking-wider transition">
+          Explore Workouts
+        </a>
+      </div>
+
+      <!-- Campaign Stats -->
+      <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+        <div class="bg-surface/80 border border-white/10 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-display font-bold text-limeNeon">48,200+</div>
+          <div class="text-xs uppercase tracking-wider text-gray-400 mt-1">Active Challengers</div>
+        </div>
+        <div class="bg-surface/80 border border-white/10 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-display font-bold text-white">1.4M</div>
+          <div class="text-xs uppercase tracking-wider text-gray-400 mt-1">Workouts Logged</div>
+        </div>
+        <div class="bg-surface/80 border border-white/10 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-display font-bold text-orangeElectric">30 Min</div>
+          <div class="text-xs uppercase tracking-wider text-gray-400 mt-1">Daily Commitment</div>
+        </div>
+        <div class="bg-surface/80 border border-white/10 rounded-2xl p-5">
+          <div class="text-3xl sm:text-4xl font-display font-bold text-white">100%</div>
+          <div class="text-xs uppercase tracking-wider text-gray-400 mt-1">Free Forever</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campaign Pillars -->
+  <section id="pillars" class="py-20 bg-surface/50 border-y border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <span class="text-limeNeon font-semibold text-sm uppercase tracking-widest">Why It Works</span>
+        <h2 class="text-3xl sm:text-5xl font-bold mt-2">Built For Real Life, Not Highlight Reels.</h2>
+      </div>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="gradient-border p-8">
+          <div class="w-12 h-12 rounded-xl bg-limeNeon/15 text-limeNeon flex items-center justify-center font-display font-bold text-xl mb-6">01</div>
+          <h3 class="text-2xl font-bold mb-3">Consistency Over Intensity</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Burnout kills more goals than laziness. Our 30-minute daily sessions build lasting momentum without wrecking your joints or your schedule.
+          </p>
+        </div>
+        <div class="gradient-border p-8">
+          <div class="w-12 h-12 rounded-xl bg-orangeElectric/15 text-orangeElectric flex items-center justify-center font-display font-bold text-xl mb-6">02</div>
+          <h3 class="text-2xl font-bold mb-3">Accessible Anywhere</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Living room, park, hotel, or gym. Every workout includes zero-equipment bodyweight tracks alongside dumbbell progressions.
+          </p>
+        </div>
+        <div class="gradient-border p-8">
+          <div class="w-12 h-12 rounded-xl bg-white/10 text-white flex items-center justify-center font-display font-bold text-xl mb-6">03</div>
+          <h3 class="text-2xl font-bold mb-3">Community Driven</h3>
+          <p class="text-gray-400 leading-relaxed">
+            Check in daily with local squads and global accountability partners. When motivation dips, your crew keeps the streak alive.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 30-Day Challenge Tracker -->
+  <section id="challenge" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-orangeElectric font-semibold text-sm uppercase tracking-widest">Interactive Preview</span>
+          <h2 class="text-3xl sm:text-5xl font-bold mt-2">Sample 8-Day Kickoff Sprint</h2>
+          <p class="text-gray-400 mt-2">Filter by focus area and click any session card to mark it complete.</p>
+        </div>
+        <!-- Progress Widget -->
+        <div class="bg-surface border border-white/10 rounded-2xl p-4 sm:min-w-[280px]">
+          <div class="flex justify-between text-sm font-semibold mb-2">
+            <span>Sprint Progress</span>
+            <span id="progress-text" class="text-limeNeon">0 / 8 Completed (0%)</span>
+          </div>
+          <div class="w-full h-2.5 bg-carbon rounded-full overflow-hidden">
+            <div id="progress-bar" class="h-full bg-gradient-to-r from-limeNeon to-orangeElectric transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap gap-2 mb-8" id="filter-buttons">
+        <button data-filter="all" class="filter-btn active px-5 py-2 rounded-full text-sm font-semibold bg-limeNeon text-carbon transition">All Sessions</button>
+        <button data-filter="Strength" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-surfaceLight text-gray-300 hover:text-white transition">Strength</button>
+        <button data-filter="Cardio" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-surfaceLight text-gray-300 hover:text-white transition">Cardio</button>
+        <button data-filter="Mobility" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-surfaceLight text-gray-300 hover:text-white transition">Mobility</button>
+        <button data-filter="Recovery" class="filter-btn px-5 py-2 rounded-full text-sm font-semibold bg-surfaceLight text-gray-300 hover:text-white transition">Recovery</button>
+      </div>
+
+      <!-- Workout Grid -->
+      <div id="workout-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+    </div>
+  </section>
+
+  <!-- Fuel & Hydration Estimator -->
+  <section id="calculator" class="py-20 bg-surface/50 border-y border-white/5">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-limeNeon font-semibold text-sm uppercase tracking-widest">Smart Nutrition</span>
+        <h2 class="text-3xl sm:text-5xl font-bold mt-2">Daily Fuel & Hydration Estimator</h2>
+        <p class="text-gray-400 mt-3">Dial in your baseline daily targets to support 30 days of consistent training.</p>
+      </div>
+
+      <div class="gradient-border p-6 sm:p-10">
+        <div class="flex justify-end mb-6">
+          <div class="inline-flex rounded-full bg-carbon p-1 border border-white/10">
+            <button id="unit-imperial" class="px-4 py-1.5 rounded-full text-xs font-bold bg-limeNeon text-carbon transition">Imperial (lbs/ft)</button>
+            <button id="unit-metric" class="px-4 py-1.5 rounded-full text-xs font-bold text-gray-400 hover:text-white transition">Metric (kg/cm)</button>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div class="space-y-5">
+            <div>
+              <label id="weight-label" class="block text-sm font-medium text-gray-300 mb-2">Weight (lbs)</label>
+              <input id="input-weight" type="number" value="165" class="w-full bg-carbon border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-limeNeon" />
+            </div>
+            <div>
+              <label id="height-label" class="block text-sm font-medium text-gray-300 mb-2">Height (inches)</label>
+              <input id="input-height" type="number" value="69" class="w-full bg-carbon border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-limeNeon" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-300 mb-2">Primary Goal</label>
+              <select id="input-goal" class="w-full bg-carbon border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-limeNeon">
+                <option value="maintain">Maintain & Energize</option>
+                <option value="lean">Lean Definition (-350 kcal)</option>
+                <option value="build">Build Strength (+300 kcal)</option>
+              </select>
+            </div>
+            <button id="calc-btn" class="w-full py-3.5 rounded-xl bg-limeNeon text-carbon font-display font-bold uppercase tracking-wider hover:bg-white transition">
+              Calculate My Targets
+            </button>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-carbon border border-white/10 rounded-2xl p-5">
+              <div class="text-xs uppercase tracking-wider text-gray-400">Daily Calories</div>
+              <div id="res-calories" class="text-3xl font-display font-bold text-limeNeon mt-1">2,280</div>
+              <div class="text-xs text-gray-500 mt-1">kcal / day</div>
+            </div>
+            <div class="bg-carbon border border-white/10 rounded-2xl p-5">
+              <div class="text-xs uppercase tracking-wider text-gray-400">Protein Target</div>
+              <div id="res-protein" class="text-3xl font-display font-bold text-white mt-1">145g</div>
+              <div class="text-xs text-gray-500 mt-1">muscle recovery</div>
+            </div>
+            <div class="bg-carbon border border-white/10 rounded-2xl p-5">
+              <div class="text-xs uppercase tracking-wider text-gray-400">Hydration</div>
+              <div id="res-water" class="text-3xl font-display font-bold text-orangeElectric mt-1">95 oz</div>
+              <div class="text-xs text-gray-500 mt-1">minimum daily intake</div>
+            </div>
+            <div class="bg-carbon border border-white/10 rounded-2xl p-5">
+              <div class="text-xs uppercase tracking-wider text-gray-400">BMI Index</div>
+              <div id="res-bmi" class="text-3xl font-display font-bold text-white mt-1">24.4</div>
+              <div id="res-bmi-cat" class="text-xs text-limeNeon mt-1">Optimal Range</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Stories -->
+  <section id="community" class="py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-orangeElectric font-semibold text-sm uppercase tracking-widest">Real Challengers</span>
+        <h2 class="text-3xl sm:text-5xl font-bold mt-2">30 Days Changes Everything.</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-surface border border-white/10 rounded-2xl p-7">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full bg-limeNeon/20 text-limeNeon font-display font-bold flex items-center justify-center">MR</div>
+            <div>
+              <div class="font-bold">Maya Rodriguez</div>
+              <div class="text-xs text-gray-400">Completed 3 Cohorts • Austin, TX</div>
+            </div>
+          </div>
+          <p class="text-gray-300 text-sm leading-relaxed">
+            "I used to quit every program by week two because 90-minute gym sessions weren't realistic with two kids. Thirty minutes before work completely transformed my energy."
+          </p>
+        </div>
+        <div class="bg-surface border border-white/10 rounded-2xl p-7">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full bg-orangeElectric/20 text-orangeElectric font-display font-bold flex items-center justify-center">DK</div>
+            <div>
+              <div class="font-bold">Devon Kim</div>
+              <div class="text-xs text-gray-400">First-Time Runner • Seattle, WA</div>
+            </div>
+          </div>
+          <p class="text-gray-300 text-sm leading-relaxed">
+            "Day 1 I couldn't jog for three minutes straight. By Day 30 I ran my first non-stop 5K with our local Saturday crew. The accountability is unmatched."
+          </p>
+        </div>
+        <div class="bg-surface border border-white/10 rounded-2xl p-7">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-11 h-11 rounded-full bg-white/15 text-white font-display font-bold flex items-center justify-center">AL</div>
+            <div>
+              <div class="font-bold">Amara Mensah</div>
+              <div class="text-xs text-gray-400">Remote Designer • London, UK</div>
+            </div>
+          </div>
+          <p class="text-gray-300 text-sm leading-relaxed">
+            "The mobility and recovery days saved my lower back after years of desk work. I feel stronger and sharper at 38 than I did in my twenties."
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sign-Up & Instant Pass -->
+  <section id="join" class="py-24 bg-gradient-to-b from-surface/40 to-carbon border-t border-white/10">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="signup-card" class="gradient-border p-8 sm:p-12">
+        <div class="text-center mb-8">
+          <span class="text-limeNeon font-semibold text-sm uppercase tracking-widest">Free Registration</span>
+          <h2 class="text-3xl sm:text-5xl font-bold mt-2">Lock In Your 30-Day Pledge</h2>
+          <p class="text-gray-400 mt-2">Select your primary focus and receive your instant challenger pass + starter guide.</p>
+        </div>
+
+        <form id="pledge-form" class="space-y-6">
+          <div>
+            <label class="block text-sm font-medium text-gray-300 mb-3">Choose Your Focus</label>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="goal-cards">
+              <button type="button" data-goal="Build Strength" class="goal-choice active p-3.5 rounded-xl border border-limeNeon bg-limeNeon/10 text-left transition">
+                <div class="font-display font-bold text-sm text-limeNeon">Build Strength</div>
+                <div class="text-xs text-gray-400 mt-1">Power & muscle</div>
+              </button>
+              <button type="button" data-goal="Boost Endurance" class="goal-choice p-3.5 rounded-xl border border-white/10 bg-carbon text-left hover:border-white/30 transition">
+                <div class="font-display font-bold text-sm text-white">Endurance</div>
+                <div class="text-xs text-gray-400 mt-1">Stamina & cardio</div>
+              </button>
+              <button type="button" data-goal="Daily Habit" class="goal-choice p-3.5 rounded-xl border border-white/10 bg-carbon text-left hover:border-white/30 transition">
+                <div class="font-display font-bold text-sm text-white">Daily Habit</div>
+                <div class="text-xs text-gray-400 mt-1">30-day streak</div>
+              </button>
+              <button type="button" data-goal="Mental Clarity" class="goal-choice p-3.5 rounded-xl border border-white/10 bg-carbon text-left hover:border-white/30 transition">
+                <div class="font-display font-bold text-sm text-white">Mental Clarity</div>
+                <div class="text-xs text-gray-400 mt-1">Stress & focus</div>
+              </button>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-300 mb-2">Your Name</label>
+              <input id="pledge-name" type="text" required placeholder="Alex Rivera" class="w-full bg-carbon border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-limeNeon" />
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
+              <input id="pledge-email" type="email" required placeholder="alex@example.com" class="w-full bg-carbon border border-white/15 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-limeNeon" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-xl bg-limeNeon text-carbon font-display font-bold text-base uppercase tracking-wider neon-glow transition">
+            Generate My Challenger Pass
+          </button>
+        </form>
+      </div>
+
+      <!-- Confirmation Pass (Hidden initially) -->
+      <div id="pass-card" class="hidden gradient-border p-8 sm:p-12 text-center">
+        <div class="inline-block px-4 py-1 rounded-full bg-limeNeon/15 text-limeNeon text-xs font-bold uppercase tracking-widest mb-4">
+          Official Challenger Pass
+        </div>
+        <h3 id="pass-name" class="text-3xl sm:text-4xl font-display font-bold uppercase">ALEX RIVERA</h3>
+        <p class="text-gray-400 mt-1">Committed to 30 Days of Movement</p>
+        <div class="my-6 inline-flex items-center gap-6 px-6 py-4 rounded-2xl bg-carbon border border-white/10">
+          <div class="text-left">
+            <div class="text-xs text-gray-400 uppercase">Primary Focus</div>
+            <div id="pass-goal" class="font-display font-bold text-limeNeon text-lg">Build Strength</div>
+          </div>
+          <div class="h-8 w-px bg-white/10"></div>
+          <div class="text-left">
+            <div class="text-xs text-gray-400 uppercase">Pass ID</div>
+            <div id="pass-id" class="font-display font-bold text-white text-lg">#MB-48201</div>
+          </div>
+        </div>
+        <div class="flex flex-col sm:flex-row justify-center gap-3 mt-4">
+          <button id="copy-pledge-btn" class="px-6 py-3 rounded-full bg-limeNeon text-carbon font-display font-bold text-sm uppercase tracking-wider hover:bg-white transition">
+            Copy Shareable Pledge
+          </button>
+          <button id="reset-pass-btn" class="px-6 py-3 rounded-full bg-surfaceLight text-gray-300 font-display font-bold text-sm uppercase tracking-wider hover:text-white transition">
+            Edit Details
+          </button>
+        </div>
+        <p id="copy-feedback" class="text-xs text-limeNeon mt-3 h-4"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-10 border-t border-white/10 text-center text-sm text-gray-500">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="font-display font-bold text-white text-lg mb-2">MOVE<span class="text-limeNeon">BEYOND</span></div>
+      <p>30 Days To Unstoppable • Built for everyday athletes worldwide.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
